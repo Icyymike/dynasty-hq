@@ -4,13 +4,13 @@
 Top counted: C.J. Stroud 32.3, Jahmyr Gibbs 28.1, George Pickens 24.8, Jayden Daniels 23.2
 
 **Record:** 9-2, #2 of 12 · 2041.0 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 17% (+0 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 17% (-0 pts this week)
 
 
 **Best trade idea:** give Chris Olave for Jonah Coleman: title chance 17% → 20%
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 4.
 
-**Week 12:** vs Keep Trade Cut  · projected 246.1 – 83.3 · win chance 100%
+**Week 12:** vs Keep Trade Cut  · projected 246.2 – 83.3 · win chance 100%
 Injured: Tyrone Tracy Jr. (IR), Tyler Huntley (IR)
 
 ## Alerts this week
@@ -25,7 +25,7 @@ Injured: Tyrone Tracy Jr. (IR), Tyler Huntley (IR)
 
 ## Market
 - Buy-low: Tony Pollard (D-Generation-XRated): +4.4 counted pts/wk for you, value 2,139
-- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +3.6 counted pts/wk for you, value 2,041
-- Buy-low: Josh Jacobs (Best in the 🌍): +3.3 counted pts/wk for you, value 2,128
+- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +3.5 counted pts/wk for you, value 2,041
+- Buy-low: Mike Evans (D-Generation-XRated): +3.7 counted pts/wk for you, value 2,271
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
