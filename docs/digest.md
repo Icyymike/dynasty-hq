@@ -11,7 +11,7 @@ Top counted: C.J. Stroud 26.5, Jahmyr Gibbs 25.8, Bryce Young 20.0, Antonio Will
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 12:** vs SergioRamirez · projected 200.7 – 128.3 · win chance 100%
+**Week 12:** vs SergioRamirez · projected 200.6 – 127.7 · win chance 100%
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Alerts this week
