@@ -4,14 +4,14 @@
 Top counted: C.J. Stroud 32.3, Jahmyr Gibbs 28.1, George Pickens 24.8, Jayden Daniels 23.2
 
 **Record:** 9-2, #2 of 12 · 2041.0 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 19% (-1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-2 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels for Patrick Mahomes: title chance 19% → 24%
-**Waivers:** Elijah Higgins would add 1.4 pts/wk to your lineup.
+**Best trade idea:** give Jayden Daniels for Patrick Mahomes: title chance 18% → 24%
+**Waivers:** Elijah Higgins would add 2.3 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 3.
 
-**Week 12:** vs Keep Trade Cut  · projected 236.2 – 95.9 · win chance 100%
+**Week 12:** vs Keep Trade Cut  · projected 233.9 – 95.4 · win chance 100%
 Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 
 ## Alerts this week
@@ -25,8 +25,8 @@ Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 - Tee Higgins is now Out. Rest-of-season, he now adds 4.3 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +6.1 counted pts/wk for you, value 2,127
-- Buy-low: Tony Pollard (D-Generation-XRated): +5.8 counted pts/wk for you, value 2,000
-- Buy-low: Tommy Tremble (ShamirRamirez): +1.4 counted pts/wk for you, value 208
+- Buy-low: Tommy Tremble (ShamirRamirez): +2.3 counted pts/wk for you, value 208
+- Buy-low: Colby Parkinson (THE FINAL BOSS): +2.3 counted pts/wk for you, value 393
+- Buy-low: Darnell Washington (Achane Saw Massacre): +2.3 counted pts/wk for you, value 436
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
