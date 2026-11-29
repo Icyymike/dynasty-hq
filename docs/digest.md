@@ -11,7 +11,7 @@ Top counted: C.J. Stroud 26.5, Jahmyr Gibbs 25.8, Bryce Young 20.0, Antonio Will
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 12:** vs SergioRamirez · projected 202.6 – 125.8 · win chance 100%
+**Week 12:** vs SergioRamirez · projected 203.2 – 128.3 · win chance 100%
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -23,7 +23,7 @@ Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 - **JET$ LYF3** get Zavion Thomas, 2027 3rd (Commish in Epstein Files) (Loss) ⇄ **Commish in Epstein Files** get Dalton Schultz, 2027 4th (JET$ LYF3) (Win)
 
 ## Market
-- Buy-low: Rhamondre Stevenson (MoneyMertz): +6.7 counted pts/wk for you, value 1,655
+- Buy-low: Rhamondre Stevenson (MoneyMertz): +7.8 counted pts/wk for you, value 1,655
 - Buy-low: T.J. Hockenson (jreese15): +6.1 counted pts/wk for you, value 2,289
 - Buy-low: Dalton Schultz (Commish in Epstein Files): +2.9 counted pts/wk for you, value 857
 
