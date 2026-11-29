@@ -4,14 +4,14 @@
 Top counted: C.J. Stroud 26.5, Jahmyr Gibbs 25.8, Bryce Young 20.0, Antonio Williams 16.7
 
 **Record:** 15-7, #4 of 12 · 2027.5 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (-4 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (-3 pts this week)
 
 
 **Best trade idea:** give Chase Brown for Derrick Henry: title chance 24% → 26%
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 12:** vs SergioRamirez · projected 200.1 – 128.7 · win chance 100%
+**Week 12:** vs SergioRamirez · projected 200.7 – 128.3 · win chance 100%
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -24,7 +24,7 @@ Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Market
 - Buy-low: Rhamondre Stevenson (MoneyMertz): +5.4 counted pts/wk for you, value 1,655
-- Buy-low: T.J. Hockenson (jreese15): +6.1 counted pts/wk for you, value 2,289
+- Buy-low: T.J. Hockenson (jreese15): +6.0 counted pts/wk for you, value 2,289
 - Buy-low: Dalton Schultz (Commish in Epstein Files): +2.9 counted pts/wk for you, value 857
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)

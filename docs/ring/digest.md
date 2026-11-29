@@ -11,7 +11,7 @@ Top counted: C.J. Stroud 32.3, Jahmyr Gibbs 28.1, George Pickens 24.8, Jayden Da
 **Waivers:** Elijah Higgins would add 1.7 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 3.
 
-**Week 12:** vs Keep Trade Cut  · projected 232.5 – 97.0 · win chance 100%
+**Week 12:** vs Keep Trade Cut  · projected 232.0 – 96.9 · win chance 100%
 Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 
 ## Alerts this week
