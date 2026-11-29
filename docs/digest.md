@@ -4,14 +4,14 @@
 Top counted: C.J. Stroud 26.5, Jahmyr Gibbs 25.8, Bryce Young 20.0, Antonio Williams 16.7
 
 **Record:** 15-7, #4 of 12 · 2027.5 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 2% · title 24% (-3 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 2% · title 24% (-4 pts this week)
 
 **Playoff path:** most likely seed 3; title chance with a bye 60% vs without 23%
-**Best trade idea:** give Kimani Vidal, Eli Raridon for Davante Adams: title chance 24% → 26%
+**Best trade idea:** give Chase Brown, C.J. Stroud for Joe Burrow: title chance 24% → 28%
 **Waivers:** Elijah Higgins would add 1.8 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 1, 2028: 1.
 
-**Week 12:** vs SergioRamirez · projected 203.9 – 156.3 · win chance 92%
+**Week 12:** vs SergioRamirez · projected 203.6 – 155.8 · win chance 92%
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -23,8 +23,8 @@ Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 - **JET$ LYF3** get Zavion Thomas, 2027 3rd (Commish in Epstein Files) (Loss) ⇄ **Commish in Epstein Files** get Dalton Schultz, 2027 4th (JET$ LYF3) (Win)
 
 ## Market
-- Buy-low: Kirk Cousins (Lava Me Tender): +6.0 counted pts/wk for you, value 1,987
-- Buy-low: Tony Pollard (MoneyMertz): +5.6 counted pts/wk for you, value 2,137
-- Buy-low: Dalton Schultz (Commish in Epstein Files): +2.6 counted pts/wk for you, value 807
+- Buy-low: Kirk Cousins (Lava Me Tender): +6.0 counted pts/wk for you, value 1,992
+- Buy-low: Tony Pollard (MoneyMertz): +5.6 counted pts/wk for you, value 2,089
+- Buy-low: Dalton Schultz (Commish in Epstein Files): +2.6 counted pts/wk for you, value 815
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
