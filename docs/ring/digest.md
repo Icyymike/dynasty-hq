@@ -7,11 +7,11 @@ Top counted: C.J. Stroud 32.3, Jahmyr Gibbs 28.1, George Pickens 24.8, Jayden Da
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 19% (-1 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels for Patrick Mahomes: title chance 19% → 24%
+**Best trade idea:** give Jayden Daniels for Patrick Mahomes: title chance 19% → 25%
 **Waivers:** Elijah Higgins would add 1.8 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 3.
 
-**Week 12:** vs Keep Trade Cut  · projected 233.0 – 97.6 · win chance 100%
+**Week 12:** vs Keep Trade Cut  · projected 233.1 – 97.3 · win chance 100%
 Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 
 ## Alerts this week
