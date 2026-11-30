@@ -4,14 +4,14 @@
 Top counted: C.J. Stroud 26.5, Jahmyr Gibbs 25.8, Bryce Young 20.0, Antonio Williams 16.7
 
 **Record:** 15-7, #4 of 12 · 2027.5 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (-4 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (+1 pts this week)
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 12:** vs SergioRamirez · projected 201.4 – 136.2 · win chance 100%
+**Week 12:** vs SergioRamirez · projected 202.5 – 134.7 · win chance 100%
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -23,7 +23,7 @@ Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 - **JET$ LYF3** get Zavion Thomas, 2027 3rd (Commish in Epstein Files) (Loss) ⇄ **Commish in Epstein Files** get Dalton Schultz, 2027 4th (JET$ LYF3) (Win)
 
 ## Market
-- Buy-low: Rhamondre Stevenson (MoneyMertz): +7.7 counted pts/wk for you, value 1,655
+- Buy-low: Rhamondre Stevenson (MoneyMertz): +7.6 counted pts/wk for you, value 1,655
 - Buy-low: T.J. Hockenson (jreese15): +6.1 counted pts/wk for you, value 2,289
 - Buy-low: Dalton Schultz (Commish in Epstein Files): +2.9 counted pts/wk for you, value 857
 
