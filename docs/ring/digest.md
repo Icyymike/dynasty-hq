@@ -4,7 +4,7 @@
 Top counted: C.J. Stroud 32.3, Jahmyr Gibbs 28.1, George Pickens 24.8, Jayden Daniels 23.2
 
 **Record:** 9-2, #2 of 12 · 2041.0 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-2 pts this week)
 
 
 **Best trade idea:** give Jayden Daniels for Patrick Mahomes: title chance 18% → 24%
