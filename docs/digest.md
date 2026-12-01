@@ -11,7 +11,7 @@ Top counted: Jahmyr Gibbs 45.7, C.J. Stroud 28.5, D'Andre Swift 25.7, Bryce Youn
 **Waivers:** Elijah Higgins would add 1.8 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 13:** vs Straight Outta Hampton · projected 162.4 – 127.4 · win chance 88%
+**Week 13:** vs Straight Outta Hampton · projected 162.3 – 126.9 · win chance 88%
 On bye: Ja'Kobi Lane, Matt Hibner, Jalen Nailor
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 
@@ -26,6 +26,6 @@ Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 ## Market
 - Buy-low: Mike Evans (The True Behemoth): +5.9 counted pts/wk for you, value 2,111
 - Buy-low: Tony Pollard (MoneyMertz): +5.5 counted pts/wk for you, value 2,024
-- Buy-low: Kirk Cousins (Lava Me Tender): +5.3 counted pts/wk for you, value 2,028
+- Buy-low: Kirk Cousins (Lava Me Tender): +5.4 counted pts/wk for you, value 2,028
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
