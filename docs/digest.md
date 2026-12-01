@@ -11,7 +11,7 @@ Top counted: Jahmyr Gibbs 45.7, C.J. Stroud 28.5, D'Andre Swift 25.7, Bryce Youn
 **Waivers:** Elijah Higgins would add 1.8 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 13:** vs Straight Outta Hampton · projected 162.2 – 127.4 · win chance 88%
+**Week 13:** vs Straight Outta Hampton · projected 162.4 – 127.4 · win chance 88%
 On bye: Ja'Kobi Lane, Matt Hibner, Jalen Nailor
 Injured: Dallas Goedert (Out), Juwan Johnson (Out), Malik Willis (IR)
 

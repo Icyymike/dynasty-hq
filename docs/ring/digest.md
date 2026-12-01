@@ -10,7 +10,7 @@ Top counted: Jahmyr Gibbs 52.6, DeVonta Smith 47.4, Rhamondre Stevenson 42.5, C.
 **Best trade idea:** give Mike Gesicki, Chris Olave for Christian McCaffrey: title chance 23% → 26%
 **Window:** Contend now, plan ahead. Projected rank 2026: 2, 2027: 3, 2028: 5.
 
-**Week 13:** vs Best in the 🌍 · projected 164.2 – 119.7 · win chance 87%
+**Week 13:** vs Best in the 🌍 · projected 164.2 – 119.8 · win chance 87%
 On bye: Tyler Huntley, Jalen Nailor
 Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 
@@ -28,7 +28,7 @@ Injured: Tyrone Tracy Jr. (IR), Tee Higgins (Out), Tyler Huntley (IR)
 - Set your lineup: start Rhamondre Stevenson over Josh Cameron; start Cade Otton over Mike Gesicki (win chance 93% → 94%).
 
 ## Market
-- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +5.5 counted pts/wk for you, value 2,129
+- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +5.5 counted pts/wk for you, value 2,122
 - Buy-low: Tony Pollard (D-Generation-XRated): +5.1 counted pts/wk for you, value 2,026
 - Buy-low: Mike Evans (D-Generation-XRated): +4.0 counted pts/wk for you, value 2,126
 
