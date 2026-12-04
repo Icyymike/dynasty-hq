@@ -10,7 +10,7 @@ Top counted: Jahmyr Gibbs 52.6, DeVonta Smith 47.4, Rhamondre Stevenson 42.5, C.
 **Best trade idea:** give Mike Gesicki, Chris Olave for Christian McCaffrey: title chance 28% → 30%
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 2, 2028: 4.
 
-**Week 13:** vs Best in the 🌍 · projected 167.9 – 122.0 · win chance 87%
+**Week 13:** vs Best in the 🌍 · projected 168.3 – 122.3 · win chance 87%
 On bye: Tyler Huntley, Jalen Nailor
 Injured: Tyrone Tracy Jr. (IR), Tyler Huntley (IR)
 
