@@ -4,14 +4,14 @@
 Top counted: Jahmyr Gibbs 45.7, C.J. Stroud 28.5, D'Andre Swift 25.7, Bryce Young 24.2
 
 **Record:** 17-7, #3 of 12 · 2232.9 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 21% (-2 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 21% (-3 pts this week)
 
 **Playoff path:** most likely seed 3; title chance with a bye 100% vs without 21%
 **Best trade idea:** give Eli Raridon for Deebo Samuel Sr.: title chance 21% → 23%
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 13:** vs Straight Outta Hampton · projected 163.1 – 126.5 · win chance 88%
+**Week 13:** vs Straight Outta Hampton · projected 163.1 – 126.6 · win chance 88%
 On bye: Ja'Kobi Lane, Matt Hibner, Jalen Nailor
 Injured: Kimani Vidal (Doubtful), Antonio Williams (Out), Dallas Goedert (Doubtful), Malik Willis (IR)
 
