@@ -4,14 +4,14 @@
 Top counted: Jahmyr Gibbs 45.7, C.J. Stroud 28.5, D'Andre Swift 25.7, Bryce Young 24.2
 
 **Record:** 17-7, #3 of 12 · 2232.9 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 21% (-3 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 22% (-2 pts this week)
 
-**Playoff path:** most likely seed 3; title chance with a bye 100% vs without 21%
-**Best trade idea:** give Tre' Harris for Tre Tucker: title chance 21% → 23%
+**Playoff path:** most likely seed 3; title chance with a bye 100% vs without 22%
+**Best trade idea:** give Eli Raridon for Deebo Samuel Sr.: title chance 22% → 25%
 **Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 2, 2028: 1.
 
-**Week 13:** vs Straight Outta Hampton · projected 161.6 – 123.3 · win chance 90%
+**Week 13:** vs Straight Outta Hampton · projected 161.9 – 123.0 · win chance 90%
 On bye: Ja'Kobi Lane, Matt Hibner, Jalen Nailor
 Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas Goedert (Out), Malik Willis (IR)
 
@@ -25,8 +25,8 @@ Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas 
 - Cam Skattebo is now Out. Rest-of-season, he now adds 2.5 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Mike Evans (The True Behemoth): +5.7 counted pts/wk for you, value 2,050
-- Buy-low: Tony Pollard (MoneyMertz): +5.5 counted pts/wk for you, value 2,102
-- Buy-low: Kirk Cousins (Lava Me Tender): +5.3 counted pts/wk for you, value 2,104
+- Buy-low: Mike Evans (The True Behemoth): +5.7 counted pts/wk for you, value 1,985
+- Buy-low: Tony Pollard (MoneyMertz): +5.5 counted pts/wk for you, value 2,003
+- Buy-low: Kirk Cousins (Lava Me Tender): +5.2 counted pts/wk for you, value 2,014
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
