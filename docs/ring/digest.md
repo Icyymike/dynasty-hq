@@ -7,10 +7,10 @@ Top counted: Jahmyr Gibbs 52.6, DeVonta Smith 47.4, Rhamondre Stevenson 42.5, C.
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (+6 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels, Cade Otton for Dak Prescott: title chance 24% → 27%
+**Best trade idea:** give Jayden Daniels, Cade Otton for Dak Prescott: title chance 24% → 26%
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 3, 2028: 4.
 
-**Week 13:** vs Best in the 🌍 · projected 155.2 – 149.4 · win chance 66%
+**Week 13:** vs Best in the 🌍 · projected 154.8 – 149.5 · win chance 65%
 On bye: Tyler Huntley, Jalen Nailor
 Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Higgins (Out), Tyler Huntley (IR)
 
@@ -28,8 +28,8 @@ Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Hi
 - Romeo Doubs is healthy but still on IR. He can't score until you move him back to your roster.
 
 ## Market
-- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +3.7 counted pts/wk for you, value 993
+- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +4.3 counted pts/wk for you, value 993
 - Buy-low: Kirk Cousins (Achane Saw Massacre): +5.0 counted pts/wk for you, value 2,007
-- Buy-low: Shedeur Sanders (Wake Me Up In April): +3.6 counted pts/wk for you, value 1,724
+- Buy-low: Shedeur Sanders (Wake Me Up In April): +3.8 counted pts/wk for you, value 1,724
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
