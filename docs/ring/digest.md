@@ -28,8 +28,8 @@ Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Hi
 - Romeo Doubs is healthy but still on IR. He can't score until you move him back to your roster.
 
 ## Market
-- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.3 counted pts/wk for you, value 993
-- Buy-low: Kirk Cousins (Achane Saw Massacre): +7.8 counted pts/wk for you, value 2,007
-- Buy-low: Tony Pollard (D-Generation-XRated): +6.6 counted pts/wk for you, value 1,983
+- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.3 counted pts/wk for you, value 964
+- Buy-low: Kirk Cousins (Achane Saw Massacre): +7.8 counted pts/wk for you, value 2,086
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +6.2 counted pts/wk for you, value 1,952
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
