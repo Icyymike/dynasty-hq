@@ -10,7 +10,7 @@ Top counted: Jahmyr Gibbs 52.6, DeVonta Smith 47.4, Rhamondre Stevenson 42.5, C.
 **Best trade idea:** give Jayden Daniels, Cade Otton for Dak Prescott: title chance 23% → 27%
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 3, 2028: 4.
 
-**Week 13:** vs Best in the 🌍 · projected 150.7 – 174.0 · win chance 1%
+**Week 13:** vs Best in the 🌍 · projected 150.0 – 174.0 · win chance 1%
 On bye: Tyler Huntley, Jalen Nailor
 Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Higgins (Out), Tyler Huntley (IR)
 
