@@ -4,14 +4,14 @@
 Top counted: Jahmyr Gibbs 45.7, C.J. Stroud 28.5, D'Andre Swift 25.7, Bryce Young 24.2
 
 **Record:** 17-7, #3 of 12 · 2232.9 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 19% (-4 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-3 pts this week)
 
 
-**Best trade idea:** give Tre' Harris for Tre Tucker: title chance 19% → 20%
-**Waivers:** Elijah Higgins would add 1.7 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 2, 2027: 2, 2028: 3.
+**Best trade idea:** give Eli Raridon for Deebo Samuel Sr.: title chance 18% → 22%
+**Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
+**Window:** Window open: contend. Projected rank 2026: 3, 2027: 2, 2028: 3.
 
-**Week 13:** vs Straight Outta Hampton · projected 153.0 – 119.3 · win chance 100%
+**Week 13:** vs Straight Outta Hampton · projected 157.7 – 131.3 · win chance 100%
 On bye: Ja'Kobi Lane, Matt Hibner, Jalen Nailor
 Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas Goedert (Out), Malik Willis (IR)
 
@@ -28,8 +28,8 @@ Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas 
 - **Lava Me Tender** get 2027 1st (Fat Camp) (Push) ⇄ **Fat Camp** get Kirk Cousins, 2027 4th (WavySerg) (Win)
 
 ## Market
-- Buy-low: Kirk Cousins (Fat Camp): +5.7 counted pts/wk for you, value 2,008
-- Buy-low: Tony Pollard (MoneyMertz): +5.5 counted pts/wk for you, value 1,981
-- Buy-low: Colby Parkinson (Fat Camp): +1.8 counted pts/wk for you, value 347
+- Buy-low: Tony Pollard (MoneyMertz): +5.3 counted pts/wk for you, value 1,981
+- Buy-low: Mike Evans (The True Behemoth): +4.9 counted pts/wk for you, value 1,936
+- Buy-low: Kirk Cousins (Fat Camp): +4.9 counted pts/wk for you, value 2,008
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
