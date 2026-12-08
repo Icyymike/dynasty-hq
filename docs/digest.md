@@ -11,7 +11,7 @@ Top counted: Jordan Love 29.8, Bryce Young 24.2, Jahmyr Gibbs 21.0, Eli Raridon 
 **Waivers:** Elijah Higgins would add 1.0 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 2.
 
-**Week 14:** vs Worthy Advisary · projected 168.1 – 72.1 · win chance 100%
+**Week 14:** vs Worthy Advisary · projected 168.2 – 72.1 · win chance 100%
 Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas Goedert (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -29,6 +29,6 @@ Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas 
 ## Market
 - Buy-low: Mike Evans (The True Behemoth): +6.6 counted pts/wk for you, value 1,913
 - Buy-low: Tony Pollard (MoneyMertz): +7.0 counted pts/wk for you, value 2,105
-- Buy-low: Colby Parkinson (Fat Camp): +1.8 counted pts/wk for you, value 322
+- Buy-low: Colby Parkinson (Fat Camp): +1.8 counted pts/wk for you, value 321
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
