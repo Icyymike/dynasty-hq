@@ -4,13 +4,13 @@
 Top counted: Jahmyr Gibbs 52.6, DeVonta Smith 47.4, Rhamondre Stevenson 42.5, C.J. Stroud 33.5
 
 **Record:** 10-2, #2 of 12 · 2245.7 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 26% (+4 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 28% (+4 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels, Cade Otton for Dak Prescott: title chance 26% → 32%
+**Best trade idea:** give Jayden Daniels, Mike Gesicki for Dak Prescott: title chance 28% → 31%
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 2, 2028: 4.
 
-**Week 13:** vs Best in the 🌍 · projected 150.4 – 174.0 · win chance 1%
+**Week 13:** vs Best in the 🌍 · projected 141.7 – 175.2 · win chance 0%
 On bye: Tyler Huntley, Jalen Nailor
 Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Higgins (Out), Tyler Huntley (IR)
 
@@ -18,7 +18,6 @@ Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Hi
 - Romeo Doubs is healthy but still on IR. He can't score until you move him back to your roster.
 
 ## Alerts this week
-- Set your lineup: start Isaiah Likely over Josh Cameron; start Cade Otton over Mike Gesicki (win chance 82% → 86%).
 - Romeo Doubs is back (Questionable).
 - Set your lineup: start Isaiah Likely over Josh Cameron; start Cade Otton over Mike Gesicki (win chance 81% → 85%).
 - Tee Higgins is now Out. Rest-of-season, he now adds 3.8 counted pts/wk to your lineup.
@@ -26,10 +25,11 @@ Injured: Jayden Daniels (Out), Tyrone Tracy Jr. (IR), Cam Skattebo (Out), Tee Hi
 - Jayden Daniels is now Out. Rest-of-season, he now adds 8.8 counted pts/wk to your lineup.
 - Justin Joly is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 - Romeo Doubs is healthy but still on IR. He can't score until you move him back to your roster.
+- Isaiah Likely's value moved 3,359 → 3,939 (+17%).
 
 ## Market
-- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.3 counted pts/wk for you, value 964
-- Buy-low: Kirk Cousins (Achane Saw Massacre): +7.8 counted pts/wk for you, value 2,086
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +6.2 counted pts/wk for you, value 1,952
+- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.3 counted pts/wk for you, value 1,030
+- Buy-low: Kirk Cousins (Achane Saw Massacre): +8.0 counted pts/wk for you, value 2,087
+- Buy-low: Tony Pollard (D-Generation-XRated): +6.6 counted pts/wk for you, value 2,107
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
