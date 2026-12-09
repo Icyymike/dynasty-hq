@@ -4,14 +4,14 @@
 Top counted: Jordan Love 29.8, Bryce Young 24.2, Jahmyr Gibbs 21.0, Eli Raridon 15.1
 
 **Record:** 19-7, #3 of 12 · 2393.0 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 14% (-8 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 13% (-8 pts this week)
 
 
-**Best trade idea:** give Kimani Vidal, Tre' Harris for Jordan Addison: title chance 14% → 16%
-**Waivers:** Reggie Virgil would add 1.1 pts/wk to your lineup.
+**Best trade idea:** give Kimani Vidal, Tre' Harris for Jordan Addison: title chance 13% → 16%
+**Waivers:** Reggie Virgil would add 1.2 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 4.
 
-**Week 14:** vs Worthy Advisary · projected 165.5 – 73.0 · win chance 100%
+**Week 14:** vs Worthy Advisary · projected 164.6 – 72.9 · win chance 99%
 Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas Goedert (Out), Malik Willis (IR)
 
 ## Alerts this week
@@ -27,8 +27,8 @@ Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas 
 - **Lava Me Tender** get 2027 1st (Fat Camp) (Push) ⇄ **Fat Camp** get Kirk Cousins, 2027 4th (WavySerg) (Win)
 
 ## Market
-- Buy-low: Tony Pollard (MoneyMertz): +7.3 counted pts/wk for you, value 2,147
-- Buy-low: David Njoku (MoneyMertz): +1.8 counted pts/wk for you, value 167
-- Buy-low: Mike Evans (The True Behemoth): +6.6 counted pts/wk for you, value 1,934
+- Buy-low: Mike Evans (The True Behemoth): +6.8 counted pts/wk for you, value 1,934
+- Buy-low: Spencer Rattler (The True Behemoth): +4.4 counted pts/wk for you, value 1,090
+- Buy-low: Tony Pollard (MoneyMertz): +7.1 counted pts/wk for you, value 2,147
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
