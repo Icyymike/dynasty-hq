@@ -9,13 +9,12 @@ Top counted: Jordan Love 29.8, Bryce Young 24.2, Jahmyr Gibbs 21.0, Eli Raridon 
 
 **Best trade idea:** give Kimani Vidal, Tre' Harris for Jordan Addison: title chance 13% → 16%
 **Waivers:** Reggie Virgil would add 1.2 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 4.
+**Window:** Building: next year looks better. Projected rank 2026: 3, 2027: 3, 2028: 4.
 
 **Week 14:** vs Worthy Advisary · projected 164.6 – 72.9 · win chance 99%
 Injured: Kimani Vidal (Out), Cam Skattebo (Out), Antonio Williams (Out), Dallas Goedert (Out), Malik Willis (IR)
 
 ## Alerts this week
-- Tyler Shough (Straight Outta Hampton) is Out: their QB need jumped 0.0 → 4.1 pts/wk, so they may be a QB buyer. Your spare QBs: Malik Willis.
 - Kimani Vidal is now Doubtful. Rest-of-season, he now adds 0.5 counted pts/wk to your lineup.
 - Antonio Williams is now Doubtful. Rest-of-season, he now adds 0.4 counted pts/wk to your lineup.
 - Dallas Goedert is back (Questionable).
