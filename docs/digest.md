@@ -11,7 +11,7 @@ Top counted: Jordan Love 29.8, Bryce Young 24.2, Jahmyr Gibbs 21.0, Eli Raridon 
 **Waivers:** Reggie Virgil would add 1.2 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 4.
 
-**Week 14:** vs Worthy Advisary · projected 159.7 – 86.7 · win chance 99%
+**Week 14:** vs Worthy Advisary · projected 159.8 – 86.6 · win chance 99%
 Injured: Kimani Vidal (Doubtful), Antonio Williams (Out), Malik Willis (IR)
 
 ## Alerts this week

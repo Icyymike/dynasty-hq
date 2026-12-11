@@ -10,7 +10,7 @@ Top counted: Pat Bryant 32.6, Isaiah Likely 26.0, Marcus Mariota 24.8, Jahmyr Gi
 **Best trade idea:** give Mike Gesicki, Rhamondre Stevenson for Tony Pollard: title chance 22% → 27%
 **Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
-**Week 14:** vs Wake Me Up In April · projected 153.1 – 139.6 · win chance 64%
+**Week 14:** vs Wake Me Up In April · projected 153.2 – 139.6 · win chance 64%
 On bye: George Pickens
 Injured: Tyrone Tracy Jr. (IR)
 
