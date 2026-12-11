@@ -4,32 +4,32 @@
 Top counted: Pat Bryant 32.6, Isaiah Likely 26.0, Marcus Mariota 24.8, Jahmyr Gibbs 24.3
 
 **Record:** 10-3, #2 of 12 · 2337.4 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 22% (-3 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 22% (-2 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels, Mike Gesicki for Jordan Love: title chance 22% → 28%
+**Best trade idea:** give Mike Gesicki, Rhamondre Stevenson for Tony Pollard: title chance 22% → 27%
 **Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
-**Week 14:** vs Wake Me Up In April · projected 152.1 – 141.1 · win chance 59%
+**Week 14:** vs Wake Me Up In April · projected 153.1 – 139.6 · win chance 64%
 On bye: George Pickens
 Injured: Tyrone Tracy Jr. (IR)
 
 ## To do
-- Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Hunter Henry over Mike Gesicki (win chance 51% → 70%).
+- Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Pat Bryant over Mike Gesicki (win chance 44% → 65%).
 
 ## Alerts this week
-- Set your lineup: start Isaiah Likely over Jayden Daniels; start Cade Otton over George Pickens; start Hunter Henry over Josh Cameron; start Pat Bryant over Tee Higgins (win chance 27% → 65%).
-- Jayden Daniels is back (Questionable).
 - Cam Skattebo is back (Questionable).
 - Justin Joly is back (active).
 - Tee Higgins is back (Questionable).
 - Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Hunter Henry over Mike Gesicki (win chance 55% → 74%).
 - Isaiah Likely's value moved 3,435 → 4,136 (+20%).
 - Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Hunter Henry over Mike Gesicki (win chance 51% → 70%).
+- Isaiah Likely's value moved 4,136 → 3,569 (-14%).
+- Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Pat Bryant over Mike Gesicki (win chance 44% → 65%).
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +6.2 counted pts/wk for you, value 2,157
-- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +5.0 counted pts/wk for you, value 2,293
-- Buy-low: Mike Evans (D-Generation-XRated): +3.6 counted pts/wk for you, value 1,830
+- Buy-low: Tony Pollard (D-Generation-XRated): +5.9 counted pts/wk for you, value 2,183
+- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +4.5 counted pts/wk for you, value 2,062
+- Buy-low: Blake Corum (Best in the 🌍): +5.0 counted pts/wk for you, value 2,975
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
