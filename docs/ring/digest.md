@@ -4,12 +4,12 @@
 Top counted: Pat Bryant 32.6, Isaiah Likely 26.0, Marcus Mariota 24.8, Jahmyr Gibbs 24.3
 
 **Record:** 10-3, #2 of 12 · 2337.4 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 17% (-8 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 15% (-10 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels for Dak Prescott: title chance 17% → 22%
-**Waivers:** Elijah Higgins would add 1.6 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 3, 2027: 4, 2028: 4.
+**Best trade idea:** give Jayden Daniels for Dak Prescott: title chance 15% → 20%
+**Waivers:** Elijah Higgins would add 1.9 pts/wk to your lineup.
+**Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 **Week 14:** vs Wake Me Up In April · projected 156.9 – 175.5 · win chance 0%
 On bye: George Pickens
@@ -26,8 +26,8 @@ Injured: Jahmyr Gibbs (Out)
 - Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.1 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +11.1 counted pts/wk for you, value 2,017
-- Buy-low: Justice Hill (Wake Me Up In April): +3.6 counted pts/wk for you, value 966
-- Buy-low: Dylan Sampson (jsous): +4.2 counted pts/wk for you, value 1,369
+- Buy-low: Tony Pollard (D-Generation-XRated): +10.8 counted pts/wk for you, value 2,017
+- Buy-low: Chase Brown (THE FINAL BOSS): +8.2 counted pts/wk for you, value 2,381
+- Buy-low: Josh Jacobs (Best in the 🌍): +7.0 counted pts/wk for you, value 2,287
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)

@@ -4,14 +4,14 @@
 Top counted: Jordan Love 29.8, Bryce Young 24.2, Jahmyr Gibbs 21.0, Eli Raridon 15.1
 
 **Record:** 19-7, #3 of 12 · 2393.0 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 14% (+1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 16% (+2 pts this week)
 
 
-**Best trade idea:** give Ja'Kobi Lane for Stefon Diggs: title chance 14% → 17%
-**Waivers:** Reggie Virgil would add 1.1 pts/wk to your lineup.
+**Best trade idea:** give Antonio Williams for Jaylen Waddle: title chance 16% → 18%
+**Waivers:** Reggie Virgil would add 1.2 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 4, 2028: 4.
 
-**Week 14:** vs Worthy Advisary · projected 191.5 – 110.1 · win chance 100%
+**Week 14:** vs Worthy Advisary · projected 205.8 – 110.1 · win chance 100%
 Injured: Kimani Vidal (Out), Tre' Harris (Out), Antonio Williams (Out), Chris Godwin Jr. (Out), Dallas Goedert (Out), D'Andre Swift (Out), Malik Willis (IR), Jahmyr Gibbs (Out)
 
 ## Alerts this week
@@ -24,8 +24,8 @@ Injured: Kimani Vidal (Out), Tre' Harris (Out), Antonio Williams (Out), Chris Go
 - Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.6 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +7.0 counted pts/wk for you, value 1,043
-- Buy-low: Tony Pollard (MoneyMertz): +8.8 counted pts/wk for you, value 2,015
-- Buy-low: Anthony Richardson Sr. (Lava Me Tender): +5.2 counted pts/wk for you, value 1,744
+- Buy-low: Tony Pollard (MoneyMertz): +8.7 counted pts/wk for you, value 2,015
+- Buy-low: Cade Otton (Fat Camp): +5.3 counted pts/wk for you, value 1,042
+- Buy-low: Spencer Rattler (The True Behemoth): +3.8 counted pts/wk for you, value 1,043
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
