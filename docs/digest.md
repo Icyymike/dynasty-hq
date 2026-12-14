@@ -24,8 +24,8 @@ Injured: Kimani Vidal (Out), Tre' Harris (Out), Antonio Williams (Out), Chris Go
 - Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.6 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Tony Pollard (MoneyMertz): +8.7 counted pts/wk for you, value 2,015
-- Buy-low: Cade Otton (Fat Camp): +5.3 counted pts/wk for you, value 1,042
-- Buy-low: Spencer Rattler (The True Behemoth): +3.8 counted pts/wk for you, value 1,043
+- Buy-low: Cade Otton (Fat Camp): +5.4 counted pts/wk for you, value 1,050
+- Buy-low: Tony Pollard (MoneyMertz): +8.7 counted pts/wk for you, value 2,046
+- Buy-low: Spencer Rattler (The True Behemoth): +3.8 counted pts/wk for you, value 1,066
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)

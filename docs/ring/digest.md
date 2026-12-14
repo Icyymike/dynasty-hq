@@ -7,7 +7,7 @@ Top counted: Pat Bryant 32.6, Isaiah Likely 26.0, Marcus Mariota 24.8, Jahmyr Gi
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 15% (-10 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels for Dak Prescott: title chance 15% → 20%
+**Best trade idea:** give Jayden Daniels for Dak Prescott: title chance 15% → 21%
 **Waivers:** Elijah Higgins would add 1.9 pts/wk to your lineup.
 **Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
@@ -26,8 +26,8 @@ Injured: Jahmyr Gibbs (Out)
 - Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.1 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +10.8 counted pts/wk for you, value 2,017
-- Buy-low: Chase Brown (THE FINAL BOSS): +8.2 counted pts/wk for you, value 2,381
-- Buy-low: Josh Jacobs (Best in the 🌍): +7.0 counted pts/wk for you, value 2,287
+- Buy-low: Tony Pollard (D-Generation-XRated): +10.8 counted pts/wk for you, value 2,048
+- Buy-low: Chase Brown (THE FINAL BOSS): +8.3 counted pts/wk for you, value 2,325
+- Buy-low: Josh Jacobs (Best in the 🌍): +7.0 counted pts/wk for you, value 2,309
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
