@@ -8,7 +8,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 
 **Best trade idea:** give Hunter Henry, Tee Higgins for Christian McCaffrey: title chance 14% → 17%
-**Window:** Window open: contend. Projected rank 2026: 4, 2027: 4, 2028: 4.
+**Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
 - Isaiah Likely's value moved 4,136 → 3,569 (-14%).
@@ -22,7 +22,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 ## Market
 - Buy-low: Tony Pollard (D-Generation-XRated): +6.2 counted pts/wk for you, value 2,254
-- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +4.8 counted pts/wk for you, value 2,129
-- Buy-low: Josh Jacobs (Best in the 🌍): +4.3 counted pts/wk for you, value 2,303
+- Buy-low: T.J. Hockenson (SCLSU Mud Dogs): +4.7 counted pts/wk for you, value 2,129
+- Buy-low: Josh Jacobs (Best in the 🌍): +4.2 counted pts/wk for you, value 2,303
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
