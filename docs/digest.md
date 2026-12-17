@@ -24,6 +24,6 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 ## Market
 - Buy-low: Jonnu Smith (The True Behemoth): +2.6 counted pts/wk for you, value 123
 - Buy-low: Spencer Rattler (The True Behemoth): +4.8 counted pts/wk for you, value 1,189
-- Buy-low: Mike Evans (The True Behemoth): +6.4 counted pts/wk for you, value 1,860
+- Buy-low: Mike Evans (The True Behemoth): +6.5 counted pts/wk for you, value 1,860
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
