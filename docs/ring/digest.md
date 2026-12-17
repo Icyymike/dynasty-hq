@@ -7,7 +7,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 10% (-12 pts this week)
 
 
-**Best trade idea:** give Cade Otton, Chris Olave for Christian McCaffrey: title chance 10% → 17%
+**Best trade idea:** give Cade Otton, Chris Olave for Christian McCaffrey: title chance 10% → 16%
 **Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
@@ -21,8 +21,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 - Jahmyr Gibbs is back (Questionable).
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +5.4 counted pts/wk for you, value 2,298
 - Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,163
 - Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,056
+- Buy-low: Tony Pollard (D-Generation-XRated): +4.1 counted pts/wk for you, value 2,298
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
