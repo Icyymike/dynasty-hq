@@ -21,8 +21,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 - Jahmyr Gibbs is back (Questionable).
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,163
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,056
-- Buy-low: Tony Pollard (D-Generation-XRated): +4.1 counted pts/wk for you, value 2,298
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,189
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,062
+- Buy-low: Tony Pollard (D-Generation-XRated): +4.1 counted pts/wk for you, value 2,305
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
