@@ -4,10 +4,10 @@
 Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 20.0
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 11% (-11 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 7% (-13 pts this week)
 
 
-**Best trade idea:** give Cade Otton, Chris Olave for Christian McCaffrey: title chance 11% → 17%
+**Best trade idea:** give Pat Bryant, Mike Gesicki for Mike Evans: title chance 7% → 9%
 **Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
