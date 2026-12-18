@@ -7,7 +7,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 7% (-14 pts this week)
 
 
-**Best trade idea:** give Jayden Daniels, Tyrone Tracy Jr. for Bryce Young: title chance 7% → 8%
+**Best trade idea:** give Hunter Henry, George Pickens for Jonah Coleman: title chance 7% → 10%
 **Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
@@ -21,8 +21,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +6.1 counted pts/wk for you, value 2,327
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,184
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,058
+- Buy-low: Tony Pollard (D-Generation-XRated): +6.1 counted pts/wk for you, value 2,339
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,193
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,063
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
