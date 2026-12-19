@@ -11,7 +11,6 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
-- Set your lineup: start Isaiah Likely over George Pickens; start Cade Otton over Josh Cameron; start Pat Bryant over Mike Gesicki (win chance 46% → 68%).
 - Isaiah Likely's value moved 3,657 → 4,286 (+17%).
 - Set your lineup: start Cade Otton over David Njoku (win chance 67% → 68%).
 - Tyrone Tracy Jr. is back (Questionable).
@@ -21,8 +20,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Tony Pollard (D-Generation-XRated): +6.1 counted pts/wk for you, value 2,339
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,193
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,063
+- Buy-low: Tony Pollard (D-Generation-XRated): +6.1 counted pts/wk for you, value 2,427
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,214
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.8 counted pts/wk for you, value 2,055
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
