@@ -4,10 +4,10 @@
 Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 20.0
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 6% (-14 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 8% (-16 pts this week)
 
 
-**Best trade idea:** give Hunter Henry, George Pickens for Jonah Coleman: title chance 6% → 9%
+**Best trade idea:** give Josh Cameron, C.J. Stroud for Jordan Love: title chance 8% → 11%
 **Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week

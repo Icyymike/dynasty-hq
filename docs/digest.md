@@ -7,8 +7,8 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 15% (+1 pts this week)
 
 
-**Best trade idea:** give Kimani Vidal, Bryce Young for Isaiah Likely: title chance 15% → 17%
-**Waivers:** Reggie Virgil would add 1.6 pts/wk to your lineup.
+**Best trade idea:** give Kimani Vidal, Bryce Young for Isaiah Likely: title chance 15% → 18%
+**Waivers:** Reggie Virgil would add 1.4 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 4.
 
 ## Alerts this week
@@ -22,7 +22,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 - Quinshon Judkins (JET$ LYF3) is Out: their RB need jumped 8.7 → 9.8 pts/wk, so they may be a RB buyer.
 
 ## Market
-- Buy-low: Jonnu Smith (The True Behemoth): +2.6 counted pts/wk for you, value 173
+- Buy-low: Jonnu Smith (The True Behemoth): +2.4 counted pts/wk for you, value 177
 - Buy-low: Spencer Rattler (The True Behemoth): +4.8 counted pts/wk for you, value 1,193
 - Buy-low: Mike Evans (The True Behemoth): +6.0 counted pts/wk for you, value 1,887
 
