@@ -4,10 +4,10 @@
 Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 20.0
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 22% (+8 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 25% (+11 pts this week)
 
 
-**Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 22% → 37%
+**Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 25% → 40%
 **Window:** Contend now, plan ahead. Projected rank 2026: 4, 2027: 4, 2028: 5.
 
 ## Alerts this week
@@ -18,8 +18,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: DJ Moore (Jesus the homeless hippy): +5.5 counted pts/wk for you, value 2,134
-- Buy-low: Tommy Tremble (ShamirRamirez): +2.8 counted pts/wk for you, value 909
+- Buy-low: DJ Moore (Jesus the homeless hippy): +5.8 counted pts/wk for you, value 2,134
+- Buy-low: Tommy Tremble (ShamirRamirez): +3.1 counted pts/wk for you, value 909
 - Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,197
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
