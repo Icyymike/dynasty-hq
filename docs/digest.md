@@ -4,10 +4,10 @@
 Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St. Brown 20.2
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 28% (+11 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 25% (+8 pts this week)
 
 
-**Best trade idea:** give Antonio Williams, Pat Freiermuth for DeVonta Smith: title chance 28% → 30%
+**Best trade idea:** give Antonio Williams, Pat Freiermuth for DeVonta Smith: title chance 25% → 29%
 **Waivers:** Reggie Virgil would add 1.2 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 3, 2028: 4.
 
@@ -23,7 +23,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 
 ## Market
 - Buy-low: DJ Moore (The True Behemoth): +8.6 counted pts/wk for you, value 2,119
-- Buy-low: Khalil Shakir (Lava Me Tender): +5.7 counted pts/wk for you, value 1,608
+- Buy-low: Khalil Shakir (Lava Me Tender): +5.8 counted pts/wk for you, value 1,608
 - Buy-low: Spencer Rattler (The True Behemoth): +3.7 counted pts/wk for you, value 1,197
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
