@@ -18,8 +18,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Tommy Tremble (ShamirRamirez): +3.7 counted pts/wk for you, value 909
-- Buy-low: DJ Moore (Jesus the homeless hippy): +6.4 counted pts/wk for you, value 2,134
+- Buy-low: Tommy Tremble (ShamirRamirez): +3.5 counted pts/wk for you, value 909
+- Buy-low: DJ Moore (Jesus the homeless hippy): +6.2 counted pts/wk for you, value 2,134
 - Buy-low: Spencer Rattler (THE FINAL BOSS): +3.0 counted pts/wk for you, value 1,197
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
