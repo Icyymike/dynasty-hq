@@ -4,15 +4,14 @@
 Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St. Brown 20.2
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 16% (-1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 19% (+3 pts this week)
 
 
-**Best trade idea:** give Cam Skattebo, Ja'Kobi Lane for Luther Burden III: title chance 16% → 20%
-**Waivers:** Reggie Virgil would add 1.4 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 4.
+**Best trade idea:** give Cam Skattebo, Ja'Kobi Lane for Luther Burden III: title chance 19% → 25%
+**Waivers:** Reggie Virgil would add 1.3 pts/wk to your lineup.
+**Window:** Window open: contend. Projected rank 2026: 2, 2027: 3, 2028: 4.
 
 ## Alerts this week
-- Chris Godwin Jr. is back (Questionable).
 - Dallas Goedert is back (Questionable).
 - D'Andre Swift is back (active).
 - Jahmyr Gibbs is back (Questionable).
@@ -20,10 +19,11 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 - Tre' Harris is now Out. Rest-of-season, he now adds 0.3 counted pts/wk to your lineup.
 - Quinshon Judkins (JET$ LYF3) is Out: their RB need jumped 8.7 → 9.8 pts/wk, so they may be a RB buyer.
 - Malik Willis is back (active).
+- Drake London (The True Behemoth) is Out: their WR need jumped 1.8 → 2.8 pts/wk, so they may be a WR buyer. Your spare WRs: Tre' Harris, Ja'Kobi Lane, Antonio Williams.
 
 ## Market
-- Buy-low: DJ Moore (The True Behemoth): +9.6 counted pts/wk for you, value 2,119
-- Buy-low: Jonnu Smith (The True Behemoth): +2.3 counted pts/wk for you, value 177
-- Buy-low: Khalil Shakir (Lava Me Tender): +6.7 counted pts/wk for you, value 1,608
+- Buy-low: DJ Moore (The True Behemoth): +9.3 counted pts/wk for you, value 2,119
+- Buy-low: Khalil Shakir (Lava Me Tender): +6.5 counted pts/wk for you, value 1,608
+- Buy-low: Gunnar Helm (WavySerg): +4.4 counted pts/wk for you, value 1,106
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
