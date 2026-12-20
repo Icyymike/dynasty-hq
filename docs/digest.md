@@ -4,10 +4,10 @@
 Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St. Brown 20.2
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 19% (+3 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (+8 pts this week)
 
 
-**Best trade idea:** give Cam Skattebo, Ja'Kobi Lane for Luther Burden III: title chance 19% → 25%
+**Best trade idea:** give Cam Skattebo, Ja'Kobi Lane for Luther Burden III: title chance 24% → 27%
 **Waivers:** Reggie Virgil would add 1.3 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 2, 2027: 3, 2028: 4.
 
@@ -24,6 +24,6 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 ## Market
 - Buy-low: DJ Moore (The True Behemoth): +9.3 counted pts/wk for you, value 2,119
 - Buy-low: Khalil Shakir (Lava Me Tender): +6.5 counted pts/wk for you, value 1,608
-- Buy-low: Gunnar Helm (WavySerg): +4.4 counted pts/wk for you, value 1,106
+- Buy-low: Jonnu Smith (The True Behemoth): +1.6 counted pts/wk for you, value 175
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
