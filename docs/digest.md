@@ -4,10 +4,10 @@
 Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St. Brown 20.2
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (+4 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 16% (-0 pts this week)
 
 
-**Best trade idea:** give Kimani Vidal, Bryce Young for Isaiah Likely: title chance 18% → 22%
+**Best trade idea:** give Cam Skattebo, Ja'Kobi Lane for Luther Burden III: title chance 16% → 19%
 **Waivers:** Reggie Virgil would add 1.4 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 4.
 
@@ -22,8 +22,8 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 - Malik Willis is back (active).
 
 ## Market
-- Buy-low: Jonnu Smith (The True Behemoth): +2.4 counted pts/wk for you, value 154
-- Buy-low: Spencer Rattler (The True Behemoth): +4.4 counted pts/wk for you, value 1,213
-- Buy-low: Mike Evans (The True Behemoth): +5.8 counted pts/wk for you, value 1,914
+- Buy-low: DJ Moore (The True Behemoth): +9.5 counted pts/wk for you, value 2,090
+- Buy-low: Jonnu Smith (The True Behemoth): +2.3 counted pts/wk for you, value 154
+- Buy-low: Khalil Shakir (Lava Me Tender): +6.7 counted pts/wk for you, value 1,616
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
