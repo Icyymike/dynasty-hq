@@ -7,7 +7,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 16% (+2 pts this week)
 
 
-**Best trade idea:** give Pat Bryant, Cade Otton for Tony Pollard: title chance 16% → 24%
+**Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 16% → 29%
 **Window:** Contend now, plan ahead. Projected rank 2026: 5, 2027: 4, 2028: 5.
 
 ## Alerts this week
@@ -16,8 +16,9 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
+- Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
 - Buy-low: Tommy Tremble (ShamirRamirez): +4.7 counted pts/wk for you, value 909
 - Buy-low: DJ Moore (Jesus the homeless hippy): +6.4 counted pts/wk for you, value 2,134
-- Buy-low: Tony Pollard (D-Generation-XRated): +5.8 counted pts/wk for you, value 2,358
+- Buy-low: Tony Pollard (D-Generation-XRated): +5.4 counted pts/wk for you, value 2,358
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
