@@ -12,7 +12,6 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Window:** Retool: compete while getting younger. Projected rank 2026: 5, 2027: 4, 2028: 5.
 
 ## Alerts this week
-- Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.1 counted pts/wk to your lineup.
 - Jahmyr Gibbs is back (Questionable).
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 - Carnell Tate (YinzerKing) is Out: their WR need jumped 4.8 → 6.2 pts/wk, so they may be a WR buyer. Your spare WRs: Pat Bryant, Josh Cameron, Romeo Doubs.
