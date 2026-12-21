@@ -7,7 +7,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 27% (+14 pts this week)
 
 
-**Best trade idea:** give Josh Cameron, Pat Freiermuth for Rhamondre Stevenson: title chance 27% → 31%
+**Best trade idea:** give Josh Cameron, Pat Freiermuth for Rhamondre Stevenson: title chance 27% → 30%
 **Waivers:** Reggie Virgil would add 1.5 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 4.
 
