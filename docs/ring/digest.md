@@ -4,7 +4,7 @@
 Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 20.0
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 2% (-11 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 2% (-12 pts this week)
 
 
 **Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 2% → 28%
