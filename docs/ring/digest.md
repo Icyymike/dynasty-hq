@@ -8,8 +8,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 
 **Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 2% → 26%
-**Waivers:** Davis Allen would add 4.9 pts/wk to your lineup.
-**Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 5.
+**Waivers:** Davis Allen would add 4.6 pts/wk to your lineup.
+**Window:** Retool: compete while getting younger. Projected rank 2026: 5, 2027: 4, 2028: 5.
 
 ## Alerts this week
 - Jahmyr Gibbs is now Out. Rest-of-season, he now adds 9.1 counted pts/wk to your lineup.
@@ -19,8 +19,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Jonnu Smith (D-Generation-XRated): +4.9 counted pts/wk for you, value 167
-- Buy-low: Colby Parkinson (THE FINAL BOSS): +4.9 counted pts/wk for you, value 479
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +7.9 counted pts/wk for you, value 1,197
+- Buy-low: Jonnu Smith (D-Generation-XRated): +4.6 counted pts/wk for you, value 167
+- Buy-low: Colby Parkinson (THE FINAL BOSS): +4.6 counted pts/wk for you, value 479
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +7.5 counted pts/wk for you, value 1,197
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
