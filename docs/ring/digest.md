@@ -19,8 +19,8 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Jonnu Smith (D-Generation-XRated): +4.5 counted pts/wk for you, value 167
-- Buy-low: Colby Parkinson (THE FINAL BOSS): +4.5 counted pts/wk for you, value 479
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +7.5 counted pts/wk for you, value 1,197
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +7.5 counted pts/wk for you, value 1,183
+- Buy-low: Colby Parkinson (THE FINAL BOSS): +4.5 counted pts/wk for you, value 592
+- Buy-low: Greg Dulcich (ShamirRamirez): +4.5 counted pts/wk for you, value 686
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
