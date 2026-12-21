@@ -23,7 +23,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 
 ## Market
 - Buy-low: DJ Moore (The True Behemoth): +9.5 counted pts/wk for you, value 2,095
-- Buy-low: Colby Parkinson (Fat Camp): +3.7 counted pts/wk for you, value 623
+- Buy-low: Colby Parkinson (Fat Camp): +3.7 counted pts/wk for you, value 620
 - Buy-low: Khalil Shakir (Lava Me Tender): +6.6 counted pts/wk for you, value 1,627
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
