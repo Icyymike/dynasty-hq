@@ -8,7 +8,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 
 
 **Best trade idea:** give Josh Cameron, Pat Freiermuth for Rhamondre Stevenson: title chance 27% → 30%
-**Waivers:** Reggie Virgil would add 1.5 pts/wk to your lineup.
+**Waivers:** Reggie Virgil would add 1.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 4.
 
 ## Alerts this week
@@ -22,8 +22,8 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 - Drake London (The True Behemoth) is Out: their WR need jumped 1.8 → 2.8 pts/wk, so they may be a WR buyer. Your spare WRs: Tre' Harris, Ja'Kobi Lane, Antonio Williams.
 
 ## Market
-- Buy-low: DJ Moore (The True Behemoth): +9.1 counted pts/wk for you, value 2,095
-- Buy-low: Colby Parkinson (Fat Camp): +3.7 counted pts/wk for you, value 624
-- Buy-low: Khalil Shakir (Lava Me Tender): +6.2 counted pts/wk for you, value 1,627
+- Buy-low: DJ Moore (The True Behemoth): +9.2 counted pts/wk for you, value 2,095
+- Buy-low: Colby Parkinson (Fat Camp): +3.7 counted pts/wk for you, value 623
+- Buy-low: Khalil Shakir (Lava Me Tender): +6.3 counted pts/wk for you, value 1,627
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
