@@ -5,7 +5,7 @@
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 3, 2028: 4.
+**Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 3, 2028: 3.
 
 ## Alerts this week
 - Jahmyr Gibbs is back (Questionable).
@@ -13,8 +13,8 @@
 - Carnell Tate (YinzerKing) is Out: their WR need jumped 4.8 → 6.2 pts/wk, so they may be a WR buyer. Your spare WRs: Pat Bryant, Josh Cameron, Romeo Doubs.
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +8.0 counted pts/wk for you, value 1,205
-- Buy-low: Will Howard (YinzerKing): +2.8 counted pts/wk for you, value 171
-- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.0 counted pts/wk for you, value 1,029
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +8.1 counted pts/wk for you, value 1,215
+- Buy-low: Will Howard (YinzerKing): +2.8 counted pts/wk for you, value 320
+- Buy-low: Tommy DeVito (SCLSU Mud Dogs): +5.1 counted pts/wk for you, value 1,044
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)

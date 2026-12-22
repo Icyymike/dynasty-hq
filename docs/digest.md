@@ -4,7 +4,7 @@
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 26% (+11 pts this week)
 
 
-**Best trade idea:** give Bryce Young for Parker Washington: title chance 26% → 32%
+**Best trade idea:** give Bryce Young for Parker Washington: title chance 26% → 31%
 **Waivers:** Tanner McKee would add 2.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 2, 2028: 4.
 
@@ -19,8 +19,8 @@
 - Treylon Burks is now Doubtful. Rest-of-season, he now adds 2.5 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +4.7 counted pts/wk for you, value 1,205
-- Buy-low: DJ Moore (The True Behemoth): +6.0 counted pts/wk for you, value 2,113
-- Buy-low: T.J. Hockenson (jreese15): +5.9 counted pts/wk for you, value 2,148
+- Buy-low: Spencer Rattler (The True Behemoth): +4.7 counted pts/wk for you, value 1,216
+- Buy-low: DJ Moore (The True Behemoth): +6.0 counted pts/wk for you, value 2,124
+- Buy-low: Tony Pollard (MoneyMertz): +6.3 counted pts/wk for you, value 2,353
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
