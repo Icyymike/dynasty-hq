@@ -1,15 +1,12 @@
-# Gibb Me My Trophy · Week 15 briefing
-
-**Week 14:** 203.8 vs Worthy Advisary 118.3 (W/W, median 157.3)
-Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St. Brown 20.2
+# Gibb Me My Trophy · Week 16 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 26% (+11 pts this week)
 
 
-**Best trade idea:** give Ja'Kobi Lane for Stefon Diggs: title chance 26% → 30%
-**Waivers:** Reggie Virgil would add 1.9 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 4.
+**Best trade idea:** give Bryce Young for Parker Washington: title chance 26% → 32%
+**Waivers:** Tanner McKee would add 2.6 pts/wk to your lineup.
+**Window:** Window open: contend. Projected rank 2026: 4, 2027: 2, 2028: 4.
 
 ## Alerts this week
 - Jahmyr Gibbs is back (Questionable).
@@ -22,8 +19,8 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 - Treylon Burks is now Doubtful. Rest-of-season, he now adds 2.5 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: DJ Moore (The True Behemoth): +9.6 counted pts/wk for you, value 2,113
-- Buy-low: Khalil Shakir (Lava Me Tender): +6.7 counted pts/wk for you, value 1,650
-- Buy-low: Colby Parkinson (Fat Camp): +2.8 counted pts/wk for you, value 617
+- Buy-low: Spencer Rattler (The True Behemoth): +4.7 counted pts/wk for you, value 1,205
+- Buy-low: DJ Moore (The True Behemoth): +6.0 counted pts/wk for you, value 2,113
+- Buy-low: T.J. Hockenson (jreese15): +5.9 counted pts/wk for you, value 2,148
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
