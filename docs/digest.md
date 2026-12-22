@@ -7,7 +7,7 @@ Top counted: Bryce Young 36.2, Jordan Love 35.3, Tommy Tremble 28.2, Amon-Ra St.
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 26% (+11 pts this week)
 
 
-**Best trade idea:** give Ja'Kobi Lane for Stefon Diggs: title chance 26% → 29%
+**Best trade idea:** give Ja'Kobi Lane for Stefon Diggs: title chance 26% → 30%
 **Waivers:** Reggie Virgil would add 1.9 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 1, 2027: 3, 2028: 4.
 
