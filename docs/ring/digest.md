@@ -7,7 +7,7 @@ Top counted: Cade Otton 30.7, Chris Olave 29.1, Isaiah Likely 26.7, C.J. Stroud 
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-10 pts this week)
 
 
-**Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 0% → 41%
+**Best trade idea:** give Cam Skattebo, George Pickens for Christian McCaffrey: title chance 0% → 47%
 **Waivers:** Elijah Higgins would add 4.8 pts/wk to your lineup.
 **Window:** Retool: compete while getting younger. Projected rank 2026: 3, 2027: 4, 2028: 4.
 
