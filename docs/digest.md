@@ -1,12 +1,12 @@
 # Gibb Me My Trophy · Week 16 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 24% (+9 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 21% (+4 pts this week)
 
 
-**Best trade idea:** give Bryce Young for Parker Washington: title chance 24% → 31%
-**Waivers:** Tanner McKee would add 2.8 pts/wk to your lineup.
-**Window:** Window open: contend. Projected rank 2026: 4, 2027: 2, 2028: 3.
+**Best trade idea:** give Bryce Young for Parker Washington: title chance 21% → 28%
+**Waivers:** Reggie Virgil would add 2.5 pts/wk to your lineup.
+**Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 4.
 
 ## Alerts this week
 - Jahmyr Gibbs is back (Questionable).
@@ -19,8 +19,8 @@
 - Treylon Burks is now Doubtful. Rest-of-season, he now adds 2.5 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +4.9 counted pts/wk for you, value 1,216
-- Buy-low: Samaje Perine (The True Behemoth): +3.0 counted pts/wk for you, value 608
-- Buy-low: DJ Moore (The True Behemoth): +6.1 counted pts/wk for you, value 2,124
+- Buy-low: Spencer Rattler (The True Behemoth): +5.4 counted pts/wk for you, value 1,253
+- Buy-low: DJ Moore (The True Behemoth): +6.6 counted pts/wk for you, value 2,161
+- Buy-low: Rico Dowdle (jreese15): +3.2 counted pts/wk for you, value 892
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
