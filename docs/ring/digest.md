@@ -5,7 +5,7 @@
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Window:** Retool: compete while getting younger. Projected rank 2026: 3, 2027: 4, 2028: 4.
+**Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 4.
 
 ## Alerts this week
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
@@ -13,8 +13,8 @@
 - Darius Cooper is back (Questionable).
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +7.3 counted pts/wk for you, value 1,252
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +7.3 counted pts/wk for you, value 2,038
-- Buy-low: Kirk Cousins (Achane Saw Massacre): +6.0 counted pts/wk for you, value 1,923
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +8.3 counted pts/wk for you, value 1,246
+- Buy-low: Will Howard (YinzerKing): +3.7 counted pts/wk for you, value 473
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.0 counted pts/wk for you, value 2,030
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
