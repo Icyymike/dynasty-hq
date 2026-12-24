@@ -15,8 +15,8 @@
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +8.0 counted pts/wk for you, value 1,246
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +7.4 counted pts/wk for you, value 2,030
-- Buy-low: Fernando Mendoza (ShamirRamirez): +12.2 counted pts/wk for you, value 4,443
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,292
+- Buy-low: Will Howard (YinzerKing): +3.8 counted pts/wk for you, value 676
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,051
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
