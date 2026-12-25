@@ -1,10 +1,10 @@
 # Gibb Me My Trophy · Week 16 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 17% (-1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-1 pts this week)
 
 
-**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 17% → 23%
+**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 18% → 23%
 **Waivers:** Tanner McKee would add 2.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 5, 2027: 3, 2028: 3.
 
@@ -21,6 +21,6 @@
 ## Market
 - Buy-low: Spencer Rattler (The True Behemoth): +5.7 counted pts/wk for you, value 1,315
 - Buy-low: Mike Evans (The True Behemoth): +6.0 counted pts/wk for you, value 1,823
-- Buy-low: T.J. Hockenson (jreese15): +5.7 counted pts/wk for you, value 2,080
+- Buy-low: Sean Tucker (MoneyMertz): +4.7 counted pts/wk for you, value 1,607
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
