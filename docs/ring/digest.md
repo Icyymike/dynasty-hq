@@ -14,8 +14,8 @@
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,314
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,020
-- Buy-low: Will Howard (YinzerKing): +3.8 counted pts/wk for you, value 709
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,329
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,058
+- Buy-low: Will Howard (YinzerKing): +3.9 counted pts/wk for you, value 720
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
