@@ -5,7 +5,7 @@
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Window:** Retool: compete while getting younger. Projected rank 2026: 4, 2027: 4, 2028: 4.
+**Window:** Retool: compete while getting younger. Projected rank 2026: 5, 2027: 4, 2028: 4.
 
 ## Alerts this week
 - Carnell Tate (YinzerKing) is Out: their WR need jumped 4.8 → 6.2 pts/wk, so they may be a WR buyer. Your spare WRs: Pat Bryant, Josh Cameron, Romeo Doubs.
