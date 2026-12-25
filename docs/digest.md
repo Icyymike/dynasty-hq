@@ -4,7 +4,7 @@
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 16% (-2 pts this week)
 
 
-**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 16% → 22%
+**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 16% → 20%
 **Waivers:** Tanner McKee would add 2.7 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 3.
 
@@ -19,7 +19,7 @@
 - Kimani Vidal is back (Questionable).
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +6.1 counted pts/wk for you, value 1,315
+- Buy-low: Spencer Rattler (The True Behemoth): +6.3 counted pts/wk for you, value 1,315
 - Buy-low: Mike Evans (The True Behemoth): +5.9 counted pts/wk for you, value 1,823
 - Buy-low: Sean Tucker (MoneyMertz): +4.7 counted pts/wk for you, value 1,607
 
