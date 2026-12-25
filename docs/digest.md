@@ -20,7 +20,7 @@
 
 ## Market
 - Buy-low: Spencer Rattler (The True Behemoth): +5.7 counted pts/wk for you, value 1,315
-- Buy-low: Mike Evans (The True Behemoth): +5.9 counted pts/wk for you, value 1,823
-- Buy-low: Sean Tucker (MoneyMertz): +4.7 counted pts/wk for you, value 1,607
+- Buy-low: Mike Evans (The True Behemoth): +6.0 counted pts/wk for you, value 1,823
+- Buy-low: T.J. Hockenson (jreese15): +5.7 counted pts/wk for you, value 2,080
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
