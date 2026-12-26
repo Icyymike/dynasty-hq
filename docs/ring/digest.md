@@ -1,7 +1,7 @@
 # mikec75 · Week 16 briefing
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-7 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-1 pts this week)
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
@@ -14,8 +14,9 @@
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
+- Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
 - Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,329
 - Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,058
-- Buy-low: Will Howard (YinzerKing): +3.9 counted pts/wk for you, value 720
+- Buy-low: Will Howard (YinzerKing): +3.8 counted pts/wk for you, value 720
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
