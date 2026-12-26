@@ -14,9 +14,8 @@
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,329
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,058
-- Buy-low: Will Howard (YinzerKing): +3.8 counted pts/wk for you, value 720
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.1 counted pts/wk for you, value 1,348
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.1 counted pts/wk for you, value 2,039
+- Buy-low: Will Howard (YinzerKing): +3.8 counted pts/wk for you, value 761
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
