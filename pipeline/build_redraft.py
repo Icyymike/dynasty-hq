@@ -999,8 +999,8 @@ def main():
     graded = []
     for key_, r_ in PRED["weeks"].items():
         yr_, wk_ = map(int, key_.split("-"))
-        if yr_ != season or wk_ not in weeks:
-            continue
+        if yr_ != season or wk_ not in weeks or wk_ > reg_end:
+            continue   # playoff weeks have no logged win chances (bracket pairings), so they're not graded
         rows = weeks[wk_]; act = {x[0]: x[2] for x in rows}
         for rid, mid, sc_ in rows:
             o = next((x[0] for x in rows if x[1] == mid and x[0] != rid), None)
