@@ -4,7 +4,7 @@
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 18% (-8 pts this week)
 
 
-**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 18% → 25%
+**Best trade idea:** give Dallas Goedert, Bryce Young for Isaiah Likely: title chance 18% → 24%
 **Waivers:** Tanner McKee would add 2.5 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 3.
 
