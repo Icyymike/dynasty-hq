@@ -14,7 +14,7 @@
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +10.9 counted pts/wk for you, value 1,383
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +10.8 counted pts/wk for you, value 1,383
 - Buy-low: J.J. McCarthy (Keep Trade Cut ): +6.0 counted pts/wk for you, value 2,079
 - Buy-low: Fernando Mendoza (ShamirRamirez): +11.3 counted pts/wk for you, value 4,486
 
