@@ -1,7 +1,7 @@
 # mikec75 · Week 16 briefing
 
 **Record:** 10-4, #3 of 12 · 2478.1 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-1 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-7 pts this week)
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
@@ -14,8 +14,8 @@
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +9.2 counted pts/wk for you, value 1,348
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +8.2 counted pts/wk for you, value 2,039
-- Buy-low: Will Howard (YinzerKing): +3.9 counted pts/wk for you, value 761
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +6.0 counted pts/wk for you, value 1,353
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +5.4 counted pts/wk for you, value 2,072
+- Buy-low: Fernando Mendoza (ShamirRamirez): +10.2 counted pts/wk for you, value 4,487
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
