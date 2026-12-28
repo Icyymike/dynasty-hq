@@ -1,10 +1,10 @@
 # Gibb Me My Trophy · Week 16 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 26% (+2 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 25% (+1 pts this week)
 
 
-**Best trade idea:** give Bryce Young for Bhayshul Tuten: title chance 26% → 36%
+**Best trade idea:** give Bryce Young for Bhayshul Tuten: title chance 25% → 36%
 **Waivers:** Tanner McKee would add 2.5 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 2.
 
