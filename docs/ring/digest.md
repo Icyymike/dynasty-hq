@@ -14,7 +14,7 @@
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
-- Buy-low: Spencer Rattler (THE FINAL BOSS): +12.8 counted pts/wk for you, value 1,383
+- Buy-low: Spencer Rattler (THE FINAL BOSS): +12.9 counted pts/wk for you, value 1,383
 - Buy-low: J.J. McCarthy (Keep Trade Cut ): +6.0 counted pts/wk for you, value 2,079
 - Buy-low: Shedeur Sanders (Wake Me Up In April): +2.9 counted pts/wk for you, value 2,333
 
