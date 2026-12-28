@@ -19,7 +19,7 @@
 - Chase Brown is now Out. Rest-of-season, he now adds 1.6 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +8.9 counted pts/wk for you, value 1,384
+- Buy-low: Spencer Rattler (The True Behemoth): +8.6 counted pts/wk for you, value 1,384
 - Buy-low: Khalil Shakir (Lava Me Tender): +8.1 counted pts/wk for you, value 1,917
 - Buy-low: Pat Bryant (JET$ LYF3): +9.0 counted pts/wk for you, value 2,411
 
