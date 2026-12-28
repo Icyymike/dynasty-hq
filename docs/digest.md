@@ -4,7 +4,7 @@
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 32% (+7 pts this week)
 
 
-**Best trade idea:** give Tre' Harris for Reggie Virgil: title chance 32% → 38%
+**Best trade idea:** give Bryce Young for Bhayshul Tuten: title chance 32% → 38%
 **Waivers:** Tanner McKee would add 2.6 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 3, 2027: 3, 2028: 2.
 
