@@ -1,7 +1,7 @@
 # Gibb Me My Trophy · Week 16 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 31% (+7 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 31% (+6 pts this week)
 
 
 **Best trade idea:** give Tre' Harris for Reggie Virgil: title chance 31% → 38%
