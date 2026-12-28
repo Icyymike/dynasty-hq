@@ -4,7 +4,7 @@
 **Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 17% (-7 pts this week)
 
 
-**Best trade idea:** give Jaylen Warren, Bryce Young for Chris Olave: title chance 17% → 25%
+**Best trade idea:** give Jaylen Warren, Bryce Young for Chris Olave: title chance 17% → 26%
 **Waivers:** Tanner McKee would add 2.5 pts/wk to your lineup.
 **Window:** Window open: contend. Projected rank 2026: 4, 2027: 3, 2028: 2.
 
@@ -19,8 +19,8 @@
 - Chase Brown is now Out. Rest-of-season, he now adds 1.6 counted pts/wk to your lineup.
 
 ## Market
-- Buy-low: Spencer Rattler (The True Behemoth): +9.2 counted pts/wk for you, value 1,384
-- Buy-low: Khalil Shakir (Lava Me Tender): +8.1 counted pts/wk for you, value 1,917
-- Buy-low: Pat Bryant (JET$ LYF3): +9.2 counted pts/wk for you, value 2,411
+- Buy-low: Spencer Rattler (The True Behemoth): +9.2 counted pts/wk for you, value 1,398
+- Buy-low: Khalil Shakir (Lava Me Tender): +8.1 counted pts/wk for you, value 1,913
+- Buy-low: Pat Bryant (JET$ LYF3): +9.2 counted pts/wk for you, value 2,474
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)
