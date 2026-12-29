@@ -15,6 +15,6 @@
 ## Market
 - Buy-low: Spencer Rattler (THE FINAL BOSS): +11.9 counted pts/wk for you, value 1,400
 - Buy-low: Dak Prescott (D-Generation-XRated): +14.2 counted pts/wk for you, value 4,552
-- Buy-low: J.J. McCarthy (Keep Trade Cut ): +3.7 counted pts/wk for you, value 2,153
+- Buy-low: J.J. McCarthy (Keep Trade Cut ): +4.0 counted pts/wk for you, value 2,153
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
