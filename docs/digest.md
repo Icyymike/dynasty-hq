@@ -5,8 +5,8 @@
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Waivers:** Kyle McCord would add 1.1 pts/wk to your lineup.
-**Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 1, 2028: 1.
+**Waivers:** Kyle McCord would add 1.3 pts/wk to your lineup.
+**Window:** Building: next year looks better. Projected rank 2026: 6, 2027: 1, 2028: 1.
 
 ## Alerts this week
 - Tre' Harris is back (Questionable).
