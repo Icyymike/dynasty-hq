@@ -13,4 +13,7 @@
 - Darius Cooper is back (Questionable).
 - Tank Dell is back (Questionable).
 
+## Market
+- Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
+
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
