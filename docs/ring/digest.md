@@ -5,11 +5,12 @@
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Window:** Building: next year looks better. Projected rank 2026: 3, 2027: 1, 2028: 1.
+**Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 1, 2028: 1.
 
 ## Alerts this week
-- Darius Cooper is back (Questionable).
 - Darius Cooper is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
+- Darius Cooper is back (Questionable).
+- Tank Dell is back (Questionable).
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/ring/)
