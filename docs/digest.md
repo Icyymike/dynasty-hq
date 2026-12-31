@@ -9,7 +9,6 @@
 **Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 1, 2028: 1.
 
 ## Alerts this week
-- Tre' Harris is now Out. Rest-of-season, he now adds 0.1 counted pts/wk to your lineup.
 - Pat Freiermuth is now Out. Rest-of-season, he now adds 1.2 counted pts/wk to your lineup.
 - Chase Brown is now Out. Rest-of-season, he now adds 1.6 counted pts/wk to your lineup.
 - Malik Willis is now Out. Rest-of-season, he now adds 1.4 counted pts/wk to your lineup.
@@ -17,5 +16,6 @@
 - Pat Freiermuth is back (Questionable).
 - Treylon Burks is back (Questionable).
 - Chase Brown is back (active).
+- Treylon Burks is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 
 [Open Dynasty HQ](https://icyymike.github.io/dynasty-hq/)

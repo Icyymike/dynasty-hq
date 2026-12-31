@@ -7,10 +7,14 @@
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
 **Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 1, 2028: 1.
 
+## To do
+- Kaelon Black is on your taxi squad but would add 1.6 pts/wk to your lineup. Promote him (you'll need an open roster spot).
+
 ## Alerts this week
 - Tank Dell is now Out. Rest-of-season, he now adds 0.0 counted pts/wk to your lineup.
 - Darius Cooper is back (Questionable).
 - Tank Dell is back (Questionable).
+- Kaelon Black is on your taxi squad but would add 1.6 pts/wk to your lineup. Promote him (you'll need an open roster spot).
 
 ## Market
 - Sell-high: Rhamondre Stevenson: age 28: RB values usually drop after this season
