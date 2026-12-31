@@ -1,7 +1,7 @@
 # Gibb Me My Trophy · Week 17 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-20 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-13 pts this week)
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
