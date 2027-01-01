@@ -1,12 +1,12 @@
 # Gibb Me My Trophy · Week 17 briefing
 
 **Record:** 21-7, #3 of 12 · 2596.8 PF
-**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-13 pts this week)
+**Odds:** playoffs 100% (+0 pts this week) · bye 0% · title 0% (-15 pts this week)
 
 
 **Best trade idea:** none that clearly raises your title chance; standing pat is fine.
-**Waivers:** Kyle McCord would add 1.8 pts/wk to your lineup.
-**Window:** Building: next year looks better. Projected rank 2026: 4, 2027: 1, 2028: 1.
+**Waivers:** Kyle McCord would add 1.6 pts/wk to your lineup.
+**Window:** Building: next year looks better. Projected rank 2026: 5, 2027: 1, 2028: 1.
 
 ## Alerts this week
 - Pat Freiermuth is now Out. Rest-of-season, he now adds 1.2 counted pts/wk to your lineup.
